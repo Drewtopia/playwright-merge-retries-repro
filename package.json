@@ -1,0 +1,8 @@
+{
+  "name": "playwright-merge-retries-repro",
+  "private": true,
+  "scripts": {
+    "repro": "playwright test ; playwright merge-reports --reporter=./retries-reporter.ts ./blob-report"
+  },
+  "devDependencies": { "@playwright/test": "1.66.1" }
+}
